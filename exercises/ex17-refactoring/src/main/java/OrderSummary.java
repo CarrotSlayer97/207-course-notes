@@ -87,7 +87,6 @@ public class OrderSummary {
       if (itemPrice >= 100.0) {
         premiumCount++;
       }
-      return premiumCount;
     }
     return premiumCount;
   }
